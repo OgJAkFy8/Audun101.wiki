@@ -1,0 +1,1 @@
+The Expansion pack hero might duck, roll, up, down or jump.  The locations may have more detail and items to be found, kept and used.  There might be other heroes or villains.   
